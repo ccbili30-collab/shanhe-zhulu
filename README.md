@@ -1,5 +1,7 @@
 # 山河逐鹿
 
+[浏览源码与构建说明](source/)　·　[下载完整源码 ZIP](https://github.com/ccbili30-collab/shanhe-zhulu/archive/refs/heads/main.zip)
+
 [进入成都](https://ccbili30-collab.github.io/shanhe-zhulu/)　·　[下载单文件 HTML](https://github.com/ccbili30-collab/shanhe-zhulu/releases/latest/download/shanhe-zhulu.html)　·　[百人会战](https://ccbili30-collab.github.io/shanhe-zhulu/?drill=field)　·　[骑战慢放](https://ccbili30-collab.github.io/shanhe-zhulu/?study=saddle)
 
 建安十九年，成都初定。你扮演刘备，调度百姓、建设城池，派兵争夺沿途县邑。按 **V** 切到将领视角，骑马穿过自己的队伍，亲临前线。

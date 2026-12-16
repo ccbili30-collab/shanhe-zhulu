@@ -1,0 +1,38 @@
+.riverBar{
+ display:flex;flex-direction:column;align-items:stretch;gap:6px;
+ padding:6px 24px 9px 10px;min-width:204px;
+ background:linear-gradient(108deg,#0b2224ed 34%,#0b1c1edc 85%,transparent);
+ border-left:2px solid #d5b477
+}
+.riverBar>div,.riverBar>section{display:flex;align-items:center;gap:6px}
+.riverBar>div button{gap:7px;letter-spacing:1px;color:var(--gold)}
+.riverBar strong{font:700 17px var(--serif)}
+.riverBar b,.riverBar span{font:bold 15px Georgia,var(--serif);color:#94e0bf}
+.riverBar span{color:#ff9980}
+.riverBar section button{width:28px;height:25px;font:600 14px var(--serif);color:#f5d79c;border:1px solid #bd995d91;background:#132223aa;border-radius:2px}
+.riverBar section button:hover{border-color:var(--paper);filter:brightness(1.25)}
+.riverBar section button.mine{color:#8be6cd;background:#1c463e}
+.riverBar section button.opponent{color:#ffaf9a;background:#51211d}
+.riverBar section button.clash{color:#ffc978;background:#784521}
+.riverBar i{height:2px;position:absolute;bottom:0;left:0;background:currentColor}
+@media(max-width:860px),(max-height:550px){
+ .riverBar{padding:4px 12px 4px 6px;gap:4px;min-width:147px}
+ .riverBar>div,.riverBar>section,.riverBar>div button{gap:4px}
+ .riverBar strong,.riverBar b,.riverBar span{font-size:13px}
+ .riverBar section button{width:24px;height:21px;font-size:12px}
+ .riverBar section button svg{width:15px}
+}
+@media(max-width:370px){
+ .riverBar>div button:first-child>svg{display:none}
+ .riverBar{padding:3px 4px}
+ .riverBar>section{gap:3px}
+}
+@media(max-height:440px){
+ body:not(.riding,.editing,.replaying) #task:has(.riverBar){display:block}
+}
+@media(max-height:440px) and (min-width:681px){
+ body:not(.riding,.editing,.replaying):has(.riverBar) #squad{left:180px;top:59px}
+}
+@media(max-width:350px){
+ body:not(.riding,.editing,.replaying):has(.riverBar) #squad{gap:3px;right:7px}
+}

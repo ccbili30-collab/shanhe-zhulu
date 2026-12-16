@@ -1,0 +1,259 @@
+.drillBar {
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  white-space: nowrap;
+  pointer-events: auto;
+  font-size: 13px;
+  border: 1px solid #cfaa6b;
+  box-shadow: 0 4px 15px #190d0340;
+}
+.drillBar button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 5px 10px;
+  font: inherit;
+  color: #fff5dc;
+}
+.drillBar button[aria-pressed='true'] {
+  background: #dfb570;
+  color: #272519;
+  border-radius: 3px;
+  font-weight: 650;
+}
+.drillBar button:hover {
+  box-shadow: inset 0 0 0 1px #b99a64;
+}
+.duelRank {
+  padding: 0 14px 0 10px;
+  color: #ebd1a6;
+  font-variant-numeric: tabular-nums;
+}
+.duelRank b,
+.duelRank em {
+  font-weight: 800;
+  font-style: normal;
+  color: #7be6be;
+  font-size: 15px;
+}
+.duelRank em {
+  color: #ffa285;
+}
+body:has(.drillBar) #task {
+  display: none;
+}
+@media (max-width: 920px) {
+  .drillBar {
+    font-size: 12px;
+  }
+  .drillBar button {
+    min-height: 32px;
+    padding: 6px;
+  }
+  .duelRank {
+    padding: 0 7px;
+  }
+}
+@media (max-width: 535px), (max-height: 530px) {
+  .drillBar button {
+    font-size: 11px;
+    padding: 4px;
+  }
+  .drillBar {
+    padding: 2px;
+  }
+  .duelRank {
+    font-size: 11px;
+    padding: 0 5px;
+  }
+  .duelRank b,
+  .duelRank em {
+    font-size: 12px;
+  }
+}
+body:has(.drillBar) #chrome :is(#squad, #postAlert, #bulletins) {
+  display: none;
+}
+@media (max-width: 660px) and (min-height: 531px) {
+  body:has(.drillBar) .drillBar button {
+    min-height: 37px;
+  }
+}
+@media (max-width: 610px) and (min-height: 506px) {
+  .touching.riding:has(.drillBar) #mapFrame,
+  .touching.riding:has(#film[data-drill='foot'] .drillBar) #control .ordersLine {
+    display: none;
+  }
+  .touching.riding:has(#film[data-drill='foot'] .drillBar) #thumbs {
+    --thumbY: calc(96px + env(safe-area-inset-bottom));
+  }
+  .touching.riding:has(.drillBar) #thumbs #gesture-guard {
+    bottom: calc(var(--thumbY) + 66px);
+  }
+  .touching.riding:has(.drillBar) #thumbs #gesture-move {
+    bottom: calc(var(--thumbY) + 5px);
+  }
+}
+/* These formations are assigned by the exercise.
+   Keep the same top-left slot through restarts and changes of camera. */
+body:has(.drillBar) #top .resources {
+  visibility: hidden;
+  pointer-events: none;
+}
+body:has(.drillBar) #film {
+  transform: none;
+  left: var(--g);
+  top: 14px;
+}
+body:has(.drillBar) #film .drillBar {
+  min-height: 47px;
+}
+body:has(.drillBar) #film .duelRank {
+  min-width: 89px;
+  text-align: center;
+  border-right: 1px solid #d6b36b55;
+  margin-right: 4px;
+}
+body:has(.drillBar) #float {
+  top: 82px;
+}
+body.riding:has(.drillBar) #float {
+  top: 143px;
+}
+@media (max-width: 1240px) {
+  body:has(.drillBar) #film {
+    top: 10px;
+  }
+  body:has(.drillBar) #film .drillBar {
+    min-height: 41px;
+  }
+}
+@media (max-width: 1325px) {
+  body:has(.drillBar) #epoch {
+    visibility: hidden;
+  }
+  body:has(.drillBar) #top .resources {
+    max-width: 1px;
+    overflow: hidden;
+  }
+  body:has(.drillBar) #top #time {
+    margin-left: auto;
+  }
+}
+@media (max-width: 930px) {
+  body:has(.drillBar) #film .drillBar button {
+    padding-inline: 6px;
+  }
+  body:has(.drillBar) #film .duelRank {
+    min-width: 70px;
+  }
+  body.riding:has(.drillBar) #float {
+    top: 126px;
+  }
+}
+@media (max-width: 775px), (max-height: 530px) {
+  body:has(.drillBar) #film button[data-short]::before {
+    content: attr(data-short);
+  }
+  body:has(.drillBar) #film button[data-short] .trialLabel {
+    display: none;
+  }
+  body:has(.drillBar) #film button[data-short] {
+    min-width: 35px;
+  }
+}
+@media (max-width: 704px), (max-height: 530px) {
+  body:has(.drillBar) #film {
+    top: 7px;
+    left: 7px;
+  }
+  body:has(.drillBar) #film .drillBar {
+    min-height: 35px;
+  }
+  body:has(.drillBar) #film .drillBar button {
+    padding-inline: 5px;
+  }
+  body:has(.drillBar) #film .duelRank {
+    min-width: 57px;
+  }
+  body:has(.drillBar) #film .drillBar button span {
+    display: none;
+  }
+  body.riding:has(.drillBar) #float {
+    top: 107px;
+  }
+}
+@media (max-height: 480px) {
+  body:has(.drillBar) #float {
+    display: none;
+  }
+}
+@media (max-width: 504px) {
+  body:has(.drillBar) #film {
+    top: 54px;
+    left: 6px;
+  }
+  body:has(.drillBar) #film .drillBar {
+    min-height: 38px;
+  }
+  body:has(.drillBar) #float,
+  body.riding:has(.drillBar) #float {
+    top: 102px;
+  }
+}
+@media (max-width: 364px) {
+  body:has(.drillBar) #film .duelRank {
+    display: none;
+  }
+}
+
+@media (max-width: 504px) {
+  body:has(.drillBar) #epoch {
+    visibility: visible;
+    position: absolute;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    transform: none;
+    left: 0;
+    top: -5px;
+    height: 43px;
+    padding: 0 17px 4px;
+    font-size: 13px;
+  }
+  body:has(.drillBar) #epoch i {
+    width: 19px;
+    height: 20px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 364px) {
+  body:has(.drillBar) #film .drillBar button {
+    padding-inline: 4px;
+    min-width: 28px;
+  }
+}
+#film .takeBar .startRound {
+  color: #162921;
+  background: #eed091;
+  border-radius: 4px;
+}
+#film .takeBar b {
+  font-weight: 600;
+}
+#film .takeBar button:disabled {
+  opacity: 0.45;
+}
+@media (max-width: 445px) {
+  #film .takeBar :is(.startRound, .switchRound, [data-cmd='gallery']) svg {
+    display: none;
+  }
+}
+@media (max-width: 504px) {
+  body.riding:has(.takeBar) #mapFrame {
+    display: none;
+  }
+}

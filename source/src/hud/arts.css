@@ -1,0 +1,58 @@
+.riding:not(.touching) #thumbs{
+ display:flex;gap:10px;position:absolute;right:calc(var(--g) + 14px);
+ bottom:calc(var(--g) + 59px);align-items:center
+}
+.riding:not(.touching) #thumbs>:not(.gesture){display:none}
+#thumbs button.gesture{
+ --arc:360deg;--accent:#e9c171;--diameter:57px;
+ color:var(--paper);border:1px solid #edd7a1a1;border-radius:50%;
+ width:var(--diameter);height:var(--diameter);
+ box-shadow:0 3px 8px #0005,inset 0 0 0 1px #33382e;
+ background:conic-gradient(var(--accent) var(--arc),#2c3835 var(--arc));
+ gap:1px;flex-direction:column;isolation:isolate;
+ font:600 14px var(--serif);text-shadow:0 1px 2px #0e1615;pointer-events:auto
+}
+#thumbs button.gesture:before{
+ content:"";position:absolute;inset:3px;border-radius:50%;z-index:-1;
+ background:radial-gradient(circle at 35% 20%,#354b44,#16302f 65%,#101d21);
+ border:1px solid #1d2721
+}
+#thumbs .gesture:hover{filter:brightness(1.2)}
+#thumbs .gesture>*{pointer-events:none}
+#thumbs .gesture i{color:var(--accent);display:flex;align-items:center}
+#thumbs .gesture kbd,#thumbs .gesture b{position:absolute;line-height:1;border-radius:3px;padding:2px 4px}
+#thumbs .gesture kbd{left:-7px;top:0;font-size:11px}
+#thumbs .gesture b{right:-5px;bottom:-2px;font:600 11px Georgia;color:#f4d899;background:#14201f;border:1px solid #a88a55}
+#thumbs .gesture.recovering{--accent:#a2b6a8}
+#thumbs .gesture.recovering i{opacity:.65}
+#thumbs .gesture.tired b{color:#ff956e}
+#thumbs .gesture.tired:not(.performing,.empowered){filter:grayscale(.4) brightness(.81)}
+#thumbs .gesture.performing{--accent:#abffe2;box-shadow:0 0 12px #8affc89c}
+#thumbs .gesture.empowered{--accent:#ffe5a1;box-shadow:0 0 13px #ffd05e9c}
+#thumbs .gesture.empowered:before{background:radial-gradient(circle at 35% 20%,#bd8029,#6c3917)}
+#thumbs #gesture-guard:not(.recovering){--accent:#a7eacb}
+@media(max-width:954px){
+ .riding:not(.touching) #thumbs{right:calc(var(--g) + 5px);flex-direction:column;gap:7px}
+ .riding:not(.touching) #thumbs .gesture{--diameter:47px;font-size:12px}
+ .riding #thumbs .gesture svg{width:17px;height:17px}
+}
+@media(max-width:680px){
+ .riding:not(.touching) #thumbs{bottom:193px}
+}
+@media(max-height:455px) and (max-width:680px){
+ .riding:not(.touching) #thumbs{bottom:180px}
+}
+.touching.riding #thumbs .gesture{
+ --diameter:clamp(46px,6vw,59px);font-size:13px;
+ right:calc(max(env(safe-area-inset-right),var(--away)) + var(--pad)*.73 + 11px);
+ bottom:calc(var(--thumbY) + var(--pad)*.73 - 5px)
+}
+.touching.riding #thumbs #gesture-guard{bottom:calc(var(--thumbY) + var(--pad)*.73 + var(--diameter) + 4px)}
+.touching.riding #thumbs .gesture b{font-size:10px;padding:1px 3px;right:-3px}
+@media(max-width:710px) and (max-height:540px){
+ .touching.riding #thumbs .gesture{--diameter:43px;font-size:12px;bottom:calc(var(--thumbY) + 88px)}
+ .touching.riding #thumbs #gesture-guard{bottom:calc(var(--thumbY) + 140px)}
+}
+@media(max-width:610px) and (min-height:506px){
+ .touching.riding #thumbs .gesture{--diameter:49px}
+}

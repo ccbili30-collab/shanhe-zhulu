@@ -1,0 +1,6 @@
+{
+  "compilerOptions":{
+    "strict":true,"noUnusedLocals":true,"noUnusedParameters":true,"target":"ES2022","module":"ESNext","lib":["ES2022","DOM","DOM.Iterable"],
+    "moduleResolution":"Bundler","isolatedModules":true,"resolveJsonModule":true,"noEmit":true,"skipLibCheck":true
+  },"include":["src"]
+}

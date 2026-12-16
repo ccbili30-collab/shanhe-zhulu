@@ -1,0 +1,67 @@
+.newMatch .presets{grid-template-columns:repeat(10,minmax(0,1fr))}
+.modal.pastureModal{width:min(827px,95vw)}
+.pastureModal article{padding:16px 21px 22px}
+.pastureBadge,.pastureRide{display:flex;align-items:center;gap:6px;padding:5px 9px 6px;background:linear-gradient(105deg,#233e32ed,#12292adb);border:1px solid #ba9a5e;border-radius:4px;color:#ffdfa8}
+.pastureBadge{position:absolute;top:0;left:calc(100% + 5px)}
+.pastureBadge:hover,.pastureRide:hover{background:#356453}
+.pastureBadge span{font:700 15px var(--serif);white-space:nowrap}
+.pastureBadge b{display:block;font:500 12px var(--sans);color:#e4e7d4;margin-top:2px}
+.pastureRide{position:fixed;bottom:146px;left:50%;transform:translateX(-50%);font:600 14px var(--sans);white-space:nowrap}
+.ram{width:31px;height:31px;flex:none}
+.herdLedger{display:grid;grid-template-columns:1fr repeat(5,2fr);align-items:center;gap:12px;border:1px solid #af926056;background:linear-gradient(110deg,#244d42,#1f382e 42%,#0e1d1e);padding:12px 18px}
+.herdLedger .ram{width:43px;height:43px}
+.herdLedger div{padding-left:15px;border-left:1px solid #b39b604f}
+.herdLedger small,.herdMode small,.herdRow small,.pastureTitle small{display:block;font:400 12px/1.5 var(--sans);color:#bbcdba}
+.herdLedger b{color:#fff0b5;font:600 20px/1.35 var(--serif)}
+.herdModes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:13px}
+.herdMode{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:10px 12px;gap:6px;background:#10212173;border:1px solid #cda56448;text-align:left}
+.herdMode b{font:600 17px var(--serif);color:var(--gold);display:flex;align-items:center;gap:7px}
+.herdMode em{font:500 12px var(--sans);color:var(--jade);margin-left:auto}
+.herdMode.chosen,.herdRow.chosen{border-color:var(--gold);background:#305b4b99;box-shadow:inset 2px 0 var(--gold)}
+.herdMode:enabled:hover{background-color:#37665493;border-color:#ac8d5d}
+.herdBook{display:grid;grid-template-columns:274px 1fr;gap:22px;align-items:start}
+.herdBook>*,.herdRow>*{min-width:0}
+.herdBook p,.pastureModal .herdStatus{font-size:13px;line-height:1.6}
+.herdBook p{margin-bottom:0;color:#b8cab7}
+.pastureModal .herdStatus{color:#eed098;margin:11px 0 14px}
+.pastureTitle{display:flex;justify-content:space-between;align-items:baseline;font:700 18px var(--serif);letter-spacing:1px;color:var(--gold);margin:0 0 9px}
+.herdRow{display:flex;gap:11px;align-items:center;border:1px solid #c3ac7e38;background:#13252396;padding:8px 10px;margin-bottom:6px}
+.herdRow>div{margin-right:auto}
+.herdRow b{font:600 15px var(--serif);color:var(--wool)}
+.herdRow i{border:1px solid var(--wool);border-radius:50%;color:var(--wool);opacity:.9;font:700 15px var(--serif);flex:none;width:28px;height:28px;display:grid;place-items:center}
+.herdRow .edict{padding:5px 9px;min-width:max-content}
+@media(max-width:920px){
+ .newMatch .presets{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .herdBook{grid-template-columns:235px 1fr;gap:16px}
+ .pastureBadge{top:3px;padding:5px}
+ .pastureBadge span{display:none}
+ .pastureBadge .ram{width:26px;height:26px}
+ .pastureRide{bottom:158px}
+}
+@media(max-width:746px){
+ .newMatch .presets{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .herdLedger{gap:5px;padding:9px 8px;grid-template-columns:repeat(5,minmax(0,1fr))}
+ .herdLedger .ram{display:none}
+ .herdLedger b{font-size:16px}
+ .herdLedger div{padding:0;border:0;text-align:center}
+ .herdLedger small{font-size:11px}
+ .pastureModal article{padding:11px}
+ .herdBook{grid-template-columns:minmax(0,1fr);gap:9px}
+ .herdBook>div{display:grid;grid-template-columns:47% 1fr;gap:12px;align-items:center}
+ .herdMode{padding:7px 5px}
+ .herdMode b{font-size:15px;gap:3px;flex-wrap:wrap}
+ .herdModes,.herdRow{gap:5px}
+ .herdMode em{font-size:10px}
+ .herdRow{padding:8px 6px}
+ .herdRow b{font-size:13px}
+ .herdRow .edict{padding:5px 7px;font-size:12px}
+ .herdRow i{width:23px;height:23px;font-size:12px}
+}
+@media(max-width:480px){
+ .pastureBadge{top:69px;left:0}
+ .pastureBadge span{display:block}
+ .herdMode b svg,.herdRow .edict svg{display:none}
+ .herdMode b{flex-direction:column;align-items:flex-start}
+ .herdMode em{margin:0;height:15px}
+ .pastureRide{bottom:176px}
+}

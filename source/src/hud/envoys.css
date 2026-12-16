@@ -1,0 +1,135 @@
+/* A matched jade-and-cinnabar diptych frames the shared letter. */
+@media(min-width:921px){
+ .newMatch .presets{grid-template-columns:repeat(11,minmax(0,1fr))}
+ .newMatch .presets .preset{padding-inline:3px}
+}
+@media(min-width:747px) and (max-width:920px){
+ .newMatch .presets{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+#postAlert:empty{display:none}
+#notice .postAlert{min-height:34px;gap:7px;border-radius:2px;border:1px solid #b79b65;padding:5px 10px;background:linear-gradient(110deg,#264539ea,#0e2928ef);color:#ffe7aa;font:600 14px var(--serif);box-shadow:0 2px 8px #07161643}
+#notice .postAlert.urgent{border-color:#efbd73;background:linear-gradient(117deg,#903a21fa,#5c251ce8);color:#fff1c9}
+#notice .postAlert:hover{border-color:#ffdb88;color:white}
+.modal.postModal{width:min(760px,95vw)}
+.postModal article{padding:19px 26px 23px}
+.embassy{font-size:14px;line-height:1.54}
+.embassy h3,.embassy h4{font:bold 17px/1.55 var(--serif);color:#ffe5aa;margin:0}
+.embassy h4{font-size:15px}
+.embassy small,.embassy .postFine{font:400 12px/1.63 var(--sans);color:#b9c9b7}
+.embassy .postFine{margin:13px 2px 0}
+.embassy button{justify-content:center;gap:6px}
+.embassy .line{white-space:nowrap;padding:7px 12px;font-size:14px;justify-content:center;min-height:38px}
+.embassy button:disabled{filter:saturate(.48);opacity:.47}
+.embassyHosts,.embassyHost,.embassyLot,.postGoods,.armisticeOptions,.armisticeOptions>div,.postQty,.embassyPresets,.embassySubmit,.postLane,.postEntry,.embassy .embassySubmit nav,.relations b,.postGoals span,.billRow,.bill{display:flex;align-items:center}
+.embassyHosts{justify-content:space-between;position:relative;padding:13px 19px;background:linear-gradient(117deg,#153e38,#112a29 39%,#1e2923 58%,#4a2b21);border:1px solid #c5a56b61;box-shadow:inset 0 0 0 3px #0d171863}
+.embassyHost{flex:1;gap:13px}
+.embassyHost.team2{flex-direction:row-reverse;text-align:right}
+.embassyHost>.art{height:62px;width:62px;flex-shrink:0;border:2px solid #dfb668;border-radius:50%;box-shadow:0 0 0 2px #161811,0 0 0 3px #cca75c85}
+.embassyHost b{font:700 20px var(--serif);letter-spacing:2px;display:block;color:#ffe3a7}
+.relations{width:31%;text-align:center;display:grid;gap:5px}
+.relations b{justify-content:center;color:#f9b68a;gap:7px;font:700 15px var(--serif)}
+.relations.pact b{color:#9df4ca}
+.relations>div{border:1px solid #edcd8644;height:6px;background:#070d0c}
+.relations>div>i{display:block;height:100%;background:linear-gradient(90deg,#9d7b45,#ffe6a2)}
+.relations span{font-size:12px;color:#e3d6b9}
+.embassy .embassyTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#0e1e1eb8;margin:15px 0;border-bottom:1px solid #c7a27070}
+.embassyTabs .line{width:100%;border:0;background:none;box-shadow:none;border-radius:0;color:#c2cdc1;min-height:39px}
+.embassy .embassyTabs .bright{background:linear-gradient(0deg,#775d306e,transparent);box-shadow:inset 0 -2px #ecc580;color:#ffda95}
+.embassyDraft,.postTrade{border:1px solid #b6965e5c;background:#0718176b;padding:9px 18px 13px}
+.embassyPresets{border-bottom:1px solid #b6965e45;padding-bottom:10px;gap:8px}
+.embassyPresets h3{display:flex;align-items:center;gap:7px;margin-right:auto}
+.embassyPresets .edict{padding:4px 11px;color:#ffe6b6}
+.embassyLot{padding:14px 0;justify-content:space-between;gap:9px;border-bottom:1px solid #b6965e45}
+.embassyLot>div:first-child{width:87px;flex-shrink:0}
+.embassyLot small{letter-spacing:.25px}
+.postGoods{flex:1;gap:7px;justify-content:flex-start}
+.postGoods button,.armisticeOptions button{border:1px solid #b6965e52;padding:7px 9px;border-radius:3px;color:#d7d6bb;background:#20353080;font-size:13px;white-space:nowrap}
+.postGoods button[aria-pressed="true"],.armisticeOptions button[aria-pressed="true"]{background:linear-gradient(130deg,#76532f99,#5741209e);border-color:#e7b969;color:#fff0c1;box-shadow:inset 0 0 6px #ffcc7c24}
+.postGoods .art{width:25px;height:25px;flex-shrink:0}
+.postQty{background:#0a1414;border:1px solid #bea27580;border-radius:3px;justify-content:space-evenly}
+.postQty button{height:36px;width:35px;color:#ebc987;flex-shrink:0}
+.postQty b{font:bold 19px var(--serif);width:53px;color:#f8dfaf;text-align:center}
+.postQty button:hover,.postGoods button:hover,.armisticeOptions button:hover{background-color:#876c36;color:#ffedc6}
+.armisticeOptions{margin-top:14px;gap:8px}
+.armisticeOptions>h4{width:88px}
+.armisticeOptions>div{gap:7px;flex:1}
+.armisticeOptions button{min-width:76px}
+.embassySubmit,.postLane{justify-content:space-between;gap:9px;margin-top:14px}
+.embassy .embassySubmit nav{gap:7px;margin:0}
+.embassySubmit>span{color:#e0d0a7;line-height:1.58;font-size:13px;flex:1}
+.embassySubmit>span.warn{color:#ffb984}
+#postStatus:not(:empty){color:#ffcf81;margin:14px 0 0}
+#postStatus:empty{display:none}
+.embassyLetter{padding:25px 29px 17px;position:relative;background:repeating-linear-gradient(94deg,#97682705 0 1px,transparent 1px 4px),radial-gradient(85% 115% at 36% 32%,#fff1c9,#e8ca8e 81%,#c29d63);border:4px double #936736;box-shadow:inset 0 0 16px #77412136;color:#452b17;font:16px/1.75 var(--serif)}
+.embassyLetter h3{color:#533118;font:700 24px/1.6 var(--serif);margin:3px 0 15px}
+.embassyLetter small,.embassyLetter p{color:#64451f;font-weight:600}
+.embassyLetter p{margin:14px 0 0}
+.postSeal{position:absolute;right:23px;top:13px;writing-mode:vertical-rl;letter-spacing:4px;border:4px double;transform:rotate(7deg);font:bold 21px/1.2 var(--serif);color:#ad391ee6;padding:6px 3px 3px}
+.billRow{gap:10px;flex-wrap:wrap}
+.bill{background:#f7e0a983;border:1px solid #8156306e;gap:9px;padding:6px 13px}
+.bill .art{height:29px;width:29px}
+.postGoals{display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:16px;gap:8px}
+.postGoals span{gap:7px;padding:9px;background:#152927;font-size:14px;color:#f3e6c4;border:1px solid #d3b6733f}
+.postGoals span.met{color:#9aebc6;background:#1942368c}
+.postLane{margin:0;padding:8px 0}
+.postLane + .postLane,.postEntry + .postEntry{border-top:1px solid #d3b67342}
+.postLane>div{margin-right:auto}
+.postLane>div>b{display:block;color:#ffe6a5;font:bold 18px/1.65 var(--serif)}
+.postEntry{font-size:13px;gap:13px;padding:11px 6px}
+.postEntry time{color:#afbca7}
+.postEntry b{min-width:64px;font-family:var(--serif);color:#ffe3ab}
+.postEntry span{flex:1}
+.postEntry em{font-style:normal;color:#f7b397}
+.postEntry em.accepted{color:#90e3bc}
+@media(max-width:763px){
+ .postModal article{padding:13px}
+ .postGoods button{flex-direction:column;font-size:12px;padding:4px 10px;gap:1px}
+ .armisticeOptions small{max-width:110px}
+ .embassyLot>div:first-child,.armisticeOptions>h4{width:73px}
+ .postGoals{grid-template-columns:repeat(2,1fr)}
+ .embassySubmit{flex-wrap:wrap}
+ .embassySubmit>span{flex:auto}
+ .embassy .embassySubmit nav{flex-wrap:wrap}
+}
+@media(max-width:581px){
+ .embassyHosts{padding:9px}
+ .embassyHost{flex-direction:column;gap:5px}
+ .embassyHost.team2{flex-direction:column;text-align:center}
+ .embassyHost>.art{height:38px;width:38px}
+ .embassyHost small{display:none}
+ .embassyHost b{font-size:15px;letter-spacing:0}
+ .embassy .line{font-size:13px;padding:7px}
+ .relations{width:42%}
+ .relations b{font-size:14px}
+ .embassy .embassyTabs{margin:9px 0}
+ .embassyTabs .line svg,.embassyPresets h3 svg,.embassyPresets .edict svg{display:none}
+ .embassyDraft,.postTrade{padding:8px 10px 11px}
+ .embassyPresets{gap:4px;flex-wrap:wrap;padding-bottom:5px}
+ .embassyPresets h3{font-size:14px}
+ .embassyPresets .edict{font-size:12px;padding-inline:6px}
+ .embassyLot{display:grid;grid-template-columns:1fr 123px;padding:8px 0;gap:6px}
+ .embassyLot>div:first-child{width:auto}
+ .postQty{grid-area:1/2}
+ .postGoods{grid-column:1/-1;gap:4px}
+ .postGoods button{flex:1;flex-direction:row;font-size:12px;gap:3px;padding:4px 3px}
+ .postGoods .art{width:21px;height:21px}
+ .armisticeOptions{flex-wrap:wrap;margin-top:10px}
+ .armisticeOptions h4{width:auto;font-size:14px}
+ .armisticeOptions>div{gap:4px}
+ .armisticeOptions button{min-width:0;flex:1;font-size:12px;padding:6px 4px}
+ .armisticeOptions small{max-width:none;font-size:11px}
+ .postLane{flex-wrap:wrap}
+ .postLane>div{flex-basis:100%}
+ .embassySubmit{flex-direction:column;align-items:stretch;margin-top:9px}
+ .embassySubmit nav .line{flex:1}
+ .embassyLetter{padding:13px 14px}
+ .embassyLetter h3{font-size:20px}
+ .billRow{gap:5px}
+ .postSeal{right:8px;top:12px;font-size:16px}
+ .postGoals{gap:5px}
+ .postGoals span{font-size:12px;padding:6px;gap:4px}
+ .postEntry{flex-wrap:wrap;gap:5px}
+ .postEntry span{flex-basis:100%;order:4}
+ .postEntry em{margin-left:auto}
+ #notice .postAlert{font-size:12px;padding:4px 8px;gap:4px}
+}

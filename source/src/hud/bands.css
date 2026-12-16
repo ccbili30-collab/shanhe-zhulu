@@ -1,0 +1,71 @@
+.newMatch .presets{grid-template-columns:repeat(9,minmax(0,1fr));gap:5px}
+.newMatch .presets button{padding:4px 1px;letter-spacing:1px}
+.newMatch .configOptions label,.newMatch .configOptions select{min-width:0;width:100%}
+#levyPair:not(:empty),.levies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#levyPair:not(:empty){margin-top:12px;align-items:start}
+#levyPair>*:first-child,.levies>section:first-child{--levy:#95dec4;--silk:#305f4d77}
+#levyPair>*+*,.levies>section+section{--levy:#ffbe98;--silk:#99452c66}
+#levyPair>*,.levies>section{border:1px solid #ba9a6166;background:linear-gradient(130deg,var(--silk),#101e1c99 87%)}
+.pickBanner summary,.conscript,.levyLead,.levyActions,.bandModal footer,.bandSecret{display:flex;align-items:center;gap:12px}
+.pickBanner summary,.conscript{padding:8px 10px;line-height:1.45}
+.pickBanner summary{cursor:pointer;list-style:none}
+.pickBanner summary::-webkit-details-marker{display:none}
+.pickBanner summary:hover,.pickBanner summary:focus-visible{background-color:#c9a46214}
+.pickBanner details[open] svg,.pickBanner[open] summary svg{transform:rotate(180deg)}
+.pickBanner summary .art{width:56px;height:56px;border:1px solid #dfba75}
+.pickBanner summary>span{flex:1}
+#levyPair b{font:700 16px var(--serif);letter-spacing:1px;color:var(--levy);display:flex;align-items:center;justify-content:space-between}
+#levyPair small{display:block;color:#eee2c8;font-size:12px;margin-top:5px}
+#levyPair .regimentNote{margin:0 11px;padding:8px 0 0}
+#levyPair .regimentNote b{display:inline;font-size:14px}
+.conscript{min-height:74px;justify-content:center}
+.levyBook{background:linear-gradient(135deg,#326250,#193e3b);font-size:13px}
+.officeStock:has(.levyBook){flex-wrap:wrap;gap:9px 18px}
+.bandModal{width:min(922px,94vw)}
+.bandModal article{padding:15px 18px}
+.levies>section{min-width:0;display:flex;flex-direction:column;padding:15px}
+.levyLead{align-items:flex-start}
+.levyLead .art,.levies .standard .art{width:136px;height:136px;border:1px solid #d6a760;box-shadow:0 0 0 3px #ac8e4724,0 7px 22px #08080944}
+.levies h3{font:700 24px var(--serif);letter-spacing:3px;margin:3px 0 7px;color:#ffdaa3}
+.levies em{font:600 12px system-ui;color:var(--levy);letter-spacing:3px}
+.levies p,.regimentNote p{font-size:13px;color:#efe1c6;line-height:1.65;margin:3px 0 12px}
+.regimentNote{margin:14px 0 0;padding:13px 0 0;border-top:1px solid #c6955052;font-size:12px;color:#cfbc98}
+.regimentNote b{font:700 18px var(--serif);color:var(--levy);letter-spacing:2px}
+.tallies{display:grid;grid-template-columns:1fr 2fr auto;gap:2px 10px;border-top:1px solid #c6955052;margin-top:auto;color:#cbbc97;font-size:12px;white-space:pre-wrap;padding:9px 0 0}
+.tallies span:nth-child(odd){color:#f3deb6;font-weight:600}
+.levyActions,.bandSecret{margin-top:11px;gap:7px}
+.levyActions button{font-size:13px;padding:6px;flex:1;display:flex;align-items:center;justify-content:center;gap:5px}
+.bandSecret{font-size:12px;color:#b9b198;min-height:38px;justify-content:center;background:#07121065}
+.levies .standard{align-items:center;justify-content:center;gap:13px}
+.levies .standard h3{font-size:20px}
+.bandModal footer{margin-top:12px;justify-content:space-between}
+.bandModal footer p{font-size:12px;margin:0;color:#c1baa4}
+.bandModal footer button{flex:none;min-height:34px}
+@media(max-width:852px){
+ .newMatch .presets button{letter-spacing:0;font-size:13px}
+ .levies>section{padding:11px}
+ .bandModal article{padding:12px}
+ .levyLead .art{width:110px;height:110px}
+ .levies h3{font-size:19px}
+ .levies p{font-size:12px}
+ .levyActions button{font-size:12px}
+}
+@media(max-width:738px){
+ .newMatch .presets{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .newMatch .presets button{min-height:30px;letter-spacing:2px}
+ .levies,#levyPair:not(:empty){grid-template-columns:minmax(0,1fr);gap:9px}
+ .officeStock:has(.levyBook){gap:5px}
+ .pickBanner summary{padding:6px}
+ .pickBanner summary .art{width:50px;height:50px}
+ #levyPair small{font-size:11px}
+ .levies .standard .art{width:68px;height:68px}
+ .levies .standard{gap:5px}
+ .bandModal footer{flex-wrap:wrap;justify-content:center}
+}
+@media(max-width:375px){
+ .levyLead .art{width:88px;height:88px}
+ .levyLead{gap:8px}
+ .levyActions{flex-wrap:wrap}
+ .levyActions button{min-width:104px}
+ .levyActions svg{display:none}
+}

@@ -1,0 +1,51 @@
+#redCamp:not([hidden]){display:flex;gap:7px;justify-content:space-between;margin-top:8px}
+#redCamp span{display:flex;align-items:center;gap:4px;font:600 14px var(--serif);color:#ffcaa4}
+#redCamp .art{width:30px;height:30px;border-radius:50%;border:1px solid #bb7b50}
+.redRegister,.redLine .edict{background:linear-gradient(135deg,#843e2b,#49261d);border-color:#bb8055}
+.redRegister{font-size:13px}
+.rivalModal{width:min(916px,94vw);background:linear-gradient(135deg,#382620f7 0%,#2a2420f8 45%,#141f1ff8)}
+.rivalModal article{padding:13px 22px 16px}
+.rivalModal .redTitle,.rivalModal footer,.rivalLead,.redAbility{display:flex;gap:15px;align-items:center}
+.redTitle strong{font:700 20px var(--serif);letter-spacing:2px;color:#ffd8a6}
+.redTitle span{font-size:12px;color:#d1c3a9;margin-left:auto}
+.redLine{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.redLine section{background:linear-gradient(137deg,#683c2b68,#17262745 81%);border:1px solid #d1a3605a;padding:14px}
+.rivalLead{align-items:flex-start}
+.rivalLead .art{width:122px;height:128px;flex:none;border:1px solid #d69562;box-shadow:0 0 0 3px #bea04f24,0 7px 22px #150a0b44}
+.rivalLead h3{font:700 22px var(--serif);color:#ffe1ac;letter-spacing:3px;display:flex;align-items:center;margin:1px 0 6px}
+.rivalLead b{letter-spacing:1px;color:#ffcf96;font-size:13px;padding:2px 6px;background:#743322;border:1px solid #b97845;border-radius:2px;margin-left:8px}
+.rivalLead p{color:#eee0c6;font-size:13px;line-height:1.6;margin:8px 0}
+.rivalLead small,.rivalLead .edict{font-size:12px;display:inline-flex;gap:5px;align-items:center}
+.rivalLead small{color:#c6b899}
+.redAbility{border-top:1px solid #a677493d;margin-top:13px;padding-top:11px;gap:8px;font-size:12px;line-height:1.6;color:#ded6bd}
+.redAbility b,.redAbility small{flex:none}
+.redAbility b{font:700 16px var(--serif);color:#ffc999}
+.redAbility small{font-size:11px;color:#c6ac87;margin-left:auto}
+.rivalModal footer p{font-size:12px;line-height:1.65;color:#d5c7a7;margin:0}
+.rivalModal footer .line{flex:none;font-size:14px;min-height:34px;background:#4e3526}
+@media(max-width:880px){
+ .rivalModal article{padding:10px 12px}
+ .rivalLead .art{width:103px;height:109px}
+ .redLine section{padding:10px}
+ .rivalLead p{font-size:12px}
+ #redCamp span{flex-direction:column;font-size:12px}
+}
+@media(max-width:750px){
+ .redLine{grid-template-columns:minmax(0,1fr)}
+ .redTitle strong{font-size:16px;letter-spacing:0}
+ .redTitle span{font-size:11px}
+ .rivalLead{gap:10px}
+ .rivalLead h3{font-size:18px}
+ .rivalLead .art{width:100px;height:106px}
+ .redAbility{flex-wrap:wrap;gap:6px}
+ .redAbility small{margin:0}
+ .rivalModal footer{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:461px){
+ .rivalModal .redTitle{gap:4px;flex-wrap:wrap}
+ .redLine{gap:7px}
+ .rivalLead .art{width:86px;height:91px}
+ .rivalLead p{margin:4px 0}
+ .redAbility{padding-top:7px;margin-top:8px}
+ .rivalModal .redLine .edict{padding:4px 8px}
+}

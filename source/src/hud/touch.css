@@ -1,0 +1,143 @@
+.touchTools,#thumbs{display:none}
+.touching #app :is(#chrome,#dialog) button{-webkit-touch-callout:none}
+.touching #chrome kbd{display:none}
+.touching:not(.riding,.editing,.spectateTouch,.replaying) .touchTools{
+ display:flex;justify-content:space-around;gap:1px;padding:3px
+}
+.touchTools button{min-width:36px;min-height:40px;gap:2px;color:var(--gold);font-size:11px;border-radius:3px;flex-direction:column}
+.touchTools button svg{pointer-events:none}
+.touching:not(.rotateTouch) .touchTools button:nth-child(3){display:none}
+.moreTouch .touchTools button:nth-child(2),.boxTouch .touchTools button:first-child{
+ color:#ffefc9;background:#864d18;box-shadow:inset 0 0 0 1px #d5a148
+}
+.touching #groups{right:calc(var(--g) + 174px)}
+.touching #shortcuts:has(.touchTools){gap:5px}
+.touching .quick button{min-height:30px}
+.touching .riverBar section button{min-width:29px;min-height:29px}
+.touching #mapFrame aside button{min-height:26px}
+.touching.riding #thumbs{
+ --pad:clamp(106px,14vw,144px);
+ display:block;position:absolute;inset:0;pointer-events:none;
+ --thumbY:max(30px,env(safe-area-inset-bottom));--away:clamp(18px,4vw,65px)
+}
+.touching.riding #thumbs>*{
+ position:absolute;pointer-events:auto;touch-action:none;
+ border-radius:50%;color:var(--paper);font-size:13px;letter-spacing:.05em;
+ border:1px solid #e5c489ad;box-shadow:inset 0 0 0 3px #10231ea6,0 3px 13px #101e1e59;
+ -webkit-tap-highlight-color:transparent;text-shadow:0 1px 3px #030700
+}
+#stick{
+ width:var(--pad);height:var(--pad);bottom:var(--thumbY);left:max(env(safe-area-inset-left),var(--away));
+ display:grid;place-items:center;background:radial-gradient(circle,#09151940,#0b24258f)
+}
+#stick>*{position:absolute;pointer-events:none}
+#stick i{inset:11%;border:1px dashed #f9db9680;border-radius:50%}
+#stick svg{top:2%;color:#f5daa6}
+#stick b{
+ width:43%;height:43%;border-radius:50%;border:1px solid #d5b77b;
+ background:radial-gradient(circle at 35% 24%,#49736cf0,#163431f0 65%,#122729);
+ box-shadow:inset 0 0 0 3px #ffdaa425,0 2px 6px #0d2323b3;
+ display:grid;place-items:center
+}
+#stick b:after{content:"";width:27%;height:27%;transform:rotate(45deg);border:2px solid #d3bd89;outline:1px solid #10211e60;outline-offset:2px}
+#stick.down{border-color:#fff3b5;background:#112921b8}
+#stick.down b{filter:brightness(1.3)}
+#stick.fast b{background:radial-gradient(circle at 35% 24%,#c98736,#77461e);box-shadow:0 0 16px #f7cb66}
+#touchHit,#touchLock{flex-direction:column;gap:3px;right:max(env(safe-area-inset-right),var(--away));background:radial-gradient(circle at 40% 15%,#355451df,#0d2324e6)}
+#touchHit{bottom:calc(var(--thumbY) + 7px);width:calc(var(--pad)*.73);height:calc(var(--pad)*.73)}
+#touchHit span{display:flex;flex-direction:column;gap:3px;align-items:center;pointer-events:none}
+#touchHit:not(.healing) span+span,#touchHit.healing span:first-child{display:none}
+#touchHit.healing{color:#a3f4d3}
+#touchLock{bottom:calc(var(--thumbY) + var(--pad) * .73 + 23px);width:55px;height:55px}
+#touchLock.locked,#touchHit.down{background:radial-gradient(#906124,#653918);color:#fff0b1}
+.touching.riding .rideKeys,.touching.riding #mapFrame aside{display:none}
+.touching.riding #mapFrame{width:clamp(92px,12vw,132px);top:78px;bottom:auto}
+.touching.riding #shortcuts{top:78px;bottom:auto}
+.touching.riding #shortcuts .ride{width:94px;height:43px;font-size:14px}
+.touching.riding #shortcuts span{display:block}
+.touching.riding #notice{top:139px}
+.touching.riding #control{left:50%;bottom:max(10px,env(safe-area-inset-bottom))}
+.touching.riding .saddle section button{min-height:32px;padding:3px 7px}
+.touching.riding .saddle .swapMount{width:38px;height:42px;border:1px solid #d3a66052;border-radius:3px}
+.touching.riding .saddle .rider .vital{min-width:95px}
+@media(min-width:1020px) and (min-height:625px){
+ .touching.riding #squad{left:calc(var(--g) + clamp(92px,12vw,132px) + 14px);top:83px}
+}
+@media(max-width:940px),(max-height:550px){
+ .touching.riding #mapFrame,.touching.riding #shortcuts{top:55px}
+ .touching.riding #notice{top:110px}
+ .touching.riding .saddle section button{min-height:29px;font-size:12px;padding:3px 5px}
+}
+@media(max-width:740px){
+ .touching.riding #thumbs{--pad:96px;--away:14px}
+ .touching.riding #shortcuts .ride{width:74px}
+ .touching.riding .saddle{padding:6px;gap:5px}
+ .touching.riding .saddle .rider{gap:4px}
+ .touching.riding .saddle section{gap:3px}
+ .touching.riding .saddle section button{font-size:11px;padding:2px 3px}
+ .touching .quick button{min-width:26px}
+}
+@media(max-width:680px){
+ .touching #shortcuts{right:6px}
+ .touching .touchTools button{min-width:32px}
+ .touching .touchTools{max-width:143px}
+ .touching:not(.riding) #squad{gap:4px;right:6px}
+ .touching .riverBar{min-width:142px;padding:3px 5px}
+ .touching .riverBar>section{gap:2px}
+ .touching .riverBar section button{min-width:26px}
+ .touching #notice{top:119px}
+}
+@media(max-width:610px) and (max-height:505px){
+ .touching.riding #thumbs{--pad:85px;--away:11px;--thumbY:18px}
+ .touching.riding .saddle{display:grid;justify-items:center;padding:4px 8px}
+ .touching.riding .saddle .ordersLine{padding:0;border:0}
+ .touching.riding .saddle .rider{gap:8px}
+ .touching.riding .saddle .rider .vital{width:124px}
+ .touching.riding #mapFrame{width:70px}
+}
+@media(max-width:610px) and (min-height:506px){
+ .touching.riding #thumbs{--pad:clamp(88px,26vw,114px);--away:17px;--thumbY:calc(185px + env(safe-area-inset-bottom))}
+ .touching.riding #control{bottom:max(8px,env(safe-area-inset-bottom))}
+ .touching.riding #mapFrame,.touching.riding #shortcuts{top:56px}
+ .touching.riding .saddle{display:grid;max-width:96vw;padding:8px 10px;justify-items:center}
+ .touching.riding .saddle .ordersLine{padding:0;border:0}
+ .touching.riding .saddle section{gap:5px}
+ .touching.riding .saddle .rider{gap:11px}
+ .touching.riding .saddle .rider .vital{width:139px;max-width:none}
+ .touching.riding .saddle section button{font-size:12px;min-width:45px;min-height:33px;padding:3px 7px}
+}
+@media(max-width:355px){
+ .touching:not(.riding) #squad .general{width:29px}
+ .touching .riverBar section button{min-width:25px}
+}
+@media(max-width:1019px),(max-height:624px){
+ .touching.riding #squad{
+  display:flex;flex-direction:row;gap:5px;top:57px;left:calc(var(--g) + clamp(97px,12.6vw,140px) + 8px);right:auto
+ }
+ .touching.riding #squad .general{width:35px;padding:2px}
+}
+@media(min-width:941px) and (max-width:1019px){
+ .touching.riding #squad{top:80px}
+}
+@media(max-width:380px){
+ .touching.riding #squad{top:109px;left:auto;right:8px}
+ .touching.riding #notice{top:158px}
+ .touching.riding #squad .general{width:32px}
+ .touching .goods{gap:2px;min-width:38px;padding:0 1px}
+ .touching .goods .art{width:17px;height:17px}
+ .touching #time>button[data-cmd=mute]{display:none}
+ .touching #time,#run button{min-width:0}
+}
+@media(max-width:680px) and (max-height:440px){
+ .touching:not(.riding,.editing,.replaying):has(.touchTools) #mapFrame{width:90px;top:auto;bottom:8px}
+ .touching:not(.riding,.editing,.replaying):has(.touchTools) #shortcuts{bottom:8px}
+ .touching:not(.riding,.editing,.replaying):has(.touchTools) #control{left:calc(50% - 10px)}
+ .touching:not(.riding,.editing,.replaying) #notice{display:none}
+ .touching:not(.riding) .touchTools button{min-width:28px;min-height:33px}
+}
+@media(max-width:597px) and (max-height:440px){
+ .touching:not(.riding) .commands{grid-template-columns:repeat(5, min(10vw,54px))}
+ .touching:not(.riding) .quick button{min-width:21px}
+ .touching:not(.riding) #shortcuts{max-width:106px}
+ .touching:not(.riding) .touchTools button{min-width:24px}
+}

@@ -1,0 +1,28 @@
+{
+  "name": "shanhe-zhulu",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && node tools/solo.mjs && node notices.mjs",
+    "test": "tsx --test --test-concurrency=3 tests/*.test.ts",
+    "smoke": "node tools/solo-test.mjs",
+    "terrain": "node --import tsx public-terrain.mjs"
+  },
+  "dependencies": {
+    "lucide": "0.544.0",
+    "three": "0.180.0",
+    "ws": "8.23.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/three": "0.180.0",
+    "@types/ws": "8.18.2",
+    "playwright-core": "1.56.1",
+    "prettier": "3.6.2",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}

@@ -1,0 +1,144 @@
+.openRoad{display:flex;gap:6px}
+.northDoor{background:linear-gradient(100deg,#175747ed,#142e29ee);border-color:#c29f5a}
+.northDoor:hover{background:#316752}
+.roadModal{width:min(1054px,96vw);max-height:95dvh}
+.roadModal article{padding:16px 23px 19px}
+.roadBody{display:grid;grid-template-columns:1.18fr 1fr;gap:23px}
+.marchMap,.roadSheet,.roadContent{min-width:0}
+.chartBoard{width:100%;aspect-ratio:800/664;isolation:isolate;position:relative;border:1px solid #b09765;border-radius:2px;background:#8d825a;overflow:hidden;container-type:inline-size}
+.chartBoard canvas,.chartBoard>svg,.chartBoard:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.chartBoard:after{content:'';z-index:3;box-shadow:inset 0 0 0 4px #30271775,inset 0 0 21px #2c1e0c8c;outline:1px solid #f4cd827d;outline-offset:-6px}
+.chartBoard>svg{fill:none;stroke-linejoin:round}
+.chartBoard path{stroke-width:3.2;stroke:#f0d19a;stroke-dasharray:7 5}
+.chartBoard .advance path{stroke:#ffe498;stroke-width:4.3;stroke-dasharray:9 6}
+.chartBoard .supply path{stroke:#85f5c9;stroke-dasharray:none;stroke-width:4.1}
+.chartBoard .inactive{opacity:.86}
+.chartBoard g path.roadBase{stroke-width:8;stroke:#282310a6;stroke-dasharray:none}
+.chartBoard .advance path.roadBase{stroke:#6e321fda}
+.chartBoard .supply path.roadBase{stroke:#134536}
+.routePoint{--stamp:#524323;--paper:#f8e7c3;position:absolute;transform:translate(-50%,-50%);overflow:visible;color:var(--paper);width:clamp(24px,6.6cqw,36px);aspect-ratio:1;isolation:isolate}
+.routePoint i{position:absolute;display:grid;place-items:center;inset:0;background:var(--stamp);border:1px solid #eacd8e;border-radius:4px;transform:rotate(45deg);box-shadow:0 1px 4px #221907dc,inset 0 0 0 2px #1b1b12bb}
+.routePoint i svg{transform:rotate(-45deg);width:65%;height:65%}
+.routePoint strong{position:absolute;left:110%;top:50%;padding:.22em .47em .22em .58em;color:var(--paper);white-space:nowrap;background:#1d2823e6;transform:translateY(-50%);border:1px solid #d6b678;border-radius:2px;font:700 clamp(13px,3.25cqw,17px) var(--serif);letter-spacing:.12em;box-shadow:0 1px 4px #100a0666;z-index:-1}
+.routePoint.east strong{left:auto;right:110%}
+.routePoint.blocked{--stamp:#45473d;--paper:#e0d2a8}
+.routePoint.claimed{--stamp:#155346;--paper:#8de7b9}
+.routePoint.open,.routePoint.current{--stamp:#902c1c;--paper:#fff0c4}
+.routePoint.focus,.routePoint:hover{z-index:2}
+.routePoint.focus i,.routePoint:hover i{border-color:#ffdd76;box-shadow:0 0 0 2px #362207ce,0 0 0 3.5px #ffe794,0 0 18px 7px #ffdf7a7d,inset 0 0 0 2px #22170a88}
+.routePoint.focus strong,.routePoint:hover strong{background:var(--stamp);color:#fff4bf;outline:1px solid #392608}
+.chartName,.chartNorth,.chartSeal{position:absolute;text-align:center;display:flex;color:#34220d;background:#e2cb95e6;border:1px solid #423214;outline:1px solid #e3ca8c;pointer-events:none}
+.chartName{top:6%;left:5%;padding:.34em .39em;align-items:center;writing-mode:vertical-rl;font:600 clamp(16px,5cqw,26px) var(--serif);gap:.19em;letter-spacing:.13em}
+.chartName small{font:500 .49em var(--serif);letter-spacing:.03em}
+.chartSeal{right:6%;bottom:8%;background:#8f2d1edb;color:#e8d5a1;font:600 clamp(12px,3.4cqw,20px)/1.04 var(--serif);padding:.18em .21em;transform:rotate(5deg);border-color:#eed69d;outline-color:#7b2519}
+.chartNorth{top:5%;right:5%;flex-direction:column;font:700 clamp(11px,2.5cqw,15px) var(--serif);gap:5px;padding:3px;align-items:center}
+.chartNorth svg{transform:rotate(-45deg);width:1.1em}
+.chartMissing{display:none}
+.noTerrain .chartMissing{display:block;position:absolute;right:14%;bottom:6%;background:#1b2419;color:#f8e6b8;padding:4px}
+.journeyRoster{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:11px 0}
+.journeyRoster>div,.parcel,.remnants,.marchFooter,.prepareHead,.roadLevel,.cargoOverview,.marchResult,.campaignWarning{display:flex;align-items:center;gap:8px}
+.journeyRoster .art,.parcel .art{display:block;width:37px;height:37px;border-radius:50%;border:1px solid #d2a566;flex:none}
+.journeyRoster b,.parcel b,.marchResult b{font:700 15px/1.5 var(--serif);display:block;color:var(--paper)}
+.journeyRoster small,.parcel small,.marchResult small,.roadContent small,.chartSource{font:12px/1.6 var(--sans);display:block;color:#c0cdb6}
+.remnants{font-size:12px;line-height:1.54;justify-content:space-between;border-top:1px solid #bb996440;padding-top:8px}
+.remnants b,.roadLevel b,.cargoOverview b,.northIntel b,.roadBooks b{white-space:nowrap;color:var(--gold);font-size:13px}
+.remnants span{text-align:right}
+.roadSheet{background:#09171950;border:1px solid #bc955041}
+.roadTabs{display:grid;grid-template-columns:repeat(3,1fr);background:#111f1c}
+.roadTabs .edict{min-height:40px;border:0;border-bottom:1px solid #ab8b4f45;background:none;font:700 16px var(--serif);letter-spacing:.24em;text-indent:.24em;border-radius:0}
+.roadTabs .edict.gold{color:#ffde9c;background:linear-gradient(#16372d,#2a5145);box-shadow:inset 0 -2px #dfb66e;border:0}
+.roadContent{padding:15px 20px;font-size:14px;line-height:1.65}
+.roadContent .annals,.ledger p{font:500 15px/1.85 var(--serif);color:var(--txt);text-align:justify;margin:15px 0}
+.roadContent h3{font:700 21px/1.45 var(--serif);margin:4px 0;color:var(--paper)}
+.campHead{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.campHead h3 svg{margin:0 10px 3px;color:var(--gold)}
+.campHead i{background:#782e1f;color:#f8daa0;font:600 15px var(--serif);writing-mode:vertical-rl;letter-spacing:3px;text-indent:3px;padding:5px 6px;border:1px solid #d89d69}
+.roadGoal{background:#194e403f;border-left:2px solid #d6ad58;padding:9px 12px;color:#f9edd3;margin:14px 0}
+.roadGoal b{display:block;font-size:12px;letter-spacing:1px;color:var(--gold);margin-bottom:1px}
+.roadGoal b svg{margin-bottom:4px}
+.northIntel>div{display:flex;gap:19px;margin:6px 0;color:#d7d6bd}
+.roadTools,.roadBooks>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.roadLevel{margin-top:16px;padding:12px 0;border-top:1px solid #a5895c39}
+.roadLevel .edict{flex:1}
+.cargoOverview{margin-top:13px;color:#d8e4cd;padding-top:11px;border-top:1px solid #a5895c39}
+.cargoOverview span,.marchFooter>div,.campaignWarning span,.prepareHead h3,.parcel span,.marchResult div{flex:1}
+.roadNote{color:#92d5b4;font-size:13px;padding:8px 0}
+.parcel{padding:6px 0;border-top:1px solid #9577484f}
+.parcels{margin:11px 0}
+.parcel small{display:inline-flex;font-size:12px}
+.parcel b small{color:var(--gold);margin-left:5px}
+.parcel button{border-radius:2px;border:1px solid #c69e67;width:30px;height:30px;background:#2a453c}
+.parcel button:hover{background:#6d562f}
+.parcel em{width:16px;text-align:center;font-weight:700;color:#fae5b8;font-size:16px}
+.legList>div{display:flex;align-items:center;gap:12px;padding:9px 0;font-size:13px;border-top:1px solid #9577484f}
+.legList b{color:var(--gold);font:700 16px var(--serif)}
+.legList span{margin-left:auto}
+.roadBooks{margin-bottom:11px}
+.chartSource{margin:10px 0 9px;color:#abae97}
+.marchFooter,.campaignWarning,.marchResult{padding-top:12px;border-top:1px solid #ad905650;line-height:1.55;color:#d7ceab;font-size:13px}
+.marchResult{background:#151b1c88;padding:14px 15px;border:1px solid #cf9a605e;margin:0 0 13px}
+.marchResult small{margin-top:4px}
+.marchResult button,.campaignWarning button{flex:none}
+.roadModal .marchFooter button{min-width:137px;min-height:39px}
+.roadModal .marchFooter button:only-of-type{margin-left:auto}
+.campaignWarning{color:#ffd89e}
+@media(max-width:1030px){
+ .roadBody{gap:13px;grid-template-columns:1fr 1fr}
+ .roadModal article{padding:12px 16px 16px}
+ .roadContent{padding:12px}
+ .journeyRoster>div{gap:3px}
+ .journeyRoster .art{width:31px;height:31px}
+ .journeyRoster small{font-size:10px}
+ .remnants{gap:8px}
+}
+@media(max-width:850px){
+ .journeyRoster{grid-template-columns:repeat(2,1fr)}
+ .journeyRoster>div{gap:9px}
+ .remnants{display:block}
+ .remnants span{display:block;text-align:left}
+ .roadModal .marchFooter button{min-width:100px}
+ .roadContent h3{font-size:18px}
+ .roadBody{grid-template-columns:.92fr 1fr}
+ .roadContent,.roadContent .annals,.ledger p{font-size:13px;line-height:1.6}
+ .roadLevel{gap:4px}
+ .roadSheet .edict{padding-inline:5px}
+}
+@media(max-width:695px){
+ .roadModal{width:min(95vw,500px)}
+ .roadBody{display:block}
+ .journeyRoster{grid-template-columns:repeat(4,1fr)}
+ .journeyRoster>div{gap:4px}
+ .remnants{display:flex;margin-bottom:10px}
+ .roadContent{padding:10px}
+ .marchFooter,.campaignWarning{flex-wrap:wrap}
+ .marchFooter>div,.campaignWarning span{flex:0 0 100%}
+ .marchFooter button,.campaignWarning button{flex:1}
+ .roadContent .annals{margin:10px 0}
+ .marchResult{display:block}
+ .marchResult button{margin-top:10px;width:100%}
+ .roadModal .marchFooter button{font-size:14px}
+ .chartSource{font-size:11px}
+}
+@media(max-width:465px){
+ .journeyRoster .art{width:26px;height:26px}
+ .journeyRoster b{font-size:13px}
+ .roadModal article{padding:8px 10px 12px}
+ .legList>div{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+ .legList span{grid-column:1/3;margin-left:0}
+ .legList em{justify-self:end}
+ .remnants{font-size:11px}
+ .parcel{gap:4px}
+ .parcel span>small{font-size:11px}
+ .parcel .art{width:32px;height:32px}
+ .prepareHead{gap:4px}
+ .chartName{padding:.25em}
+}
+@media(max-width:394px){
+ .journeyRoster{grid-template-columns:repeat(2,1fr)}
+ .journeyRoster>div{gap:7px}
+ .roadContent h3{font-size:15px}
+ .parcel .art{display:none}
+ .prepareHead{flex-wrap:wrap}
+ .prepareHead h3{flex-basis:100%}
+}
+.routeLoader{display:flex;align-items:center;justify-content:center;font:600 18px var(--serif);height:260px;gap:12px;color:var(--gold)}
